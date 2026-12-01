@@ -11,7 +11,8 @@
     "scripts": {
         "prebuild": "rm -rf dist/",
         "build": "webpack --profile",
-        "watch": "webpack -w"
+        "watch": "webpack -w",
+        "prepack": "npm run build"
     },
     "devDependencies": {
         "is-url": "^1.2.1",
